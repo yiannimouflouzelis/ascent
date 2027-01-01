@@ -144,3 +144,5 @@ body[data-camp="1"] .sky{background:linear-gradient(160deg,#2a6ae6,#1450d0 40%,#
 @media(max-width:560px){#vrow{gap:10px}#vrow b{font-size:25px}#vrow span{font-size:13.5px}}
 #vitals{min-height:0;align-self:start}
 #checkin #vitals{min-height:0;align-self:start}
+
+#watchset a.pill{text-decoration:none;padding:0 18px;margin:0;display:inline-flex;align-items:center;min-height:44px}#watchset .chips{margin-bottom:12px}
