@@ -168,3 +168,4 @@ button,a,summary,label{touch-action:manipulation}.view{touch-action:pan-y pinch-
 .ex.open:not(.sun *){background:rgba(255,255,255,.04);box-shadow:inset 0 0 0 1px rgba(226,241,255,.3)}.row>h2{flex:none;max-width:72%}.row>.mute{text-align:right}
 #coffee:not(.sun *){background:rgba(255,255,255,.03)}
 .bigt .item{grid-template-columns:26px 1fr}.bigt .item .ck{grid-row:1/3}.bigt .item em{grid-column:2}.bigt .row{flex-wrap:wrap}.bigt .item{row-gap:0}.bigt .item q{display:none}
+.rsrc{white-space:nowrap}.bigt .rsrc{white-space:normal}
